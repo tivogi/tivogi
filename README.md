@@ -71,6 +71,6 @@ Most recent: Pandas & Polars. Currently working through Power BI.
 
 ### Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/tomasvicente) · [CV](https://github.com/tivogi) · tomasignaciovicente@gmail.com
+[LinkedIn](https://www.linkedin.com/in/tomas-vicente-dev/) · [CV](https://github.com/tivogi) · tomasignaciovicente@gmail.com
 
 *Open to remote work with US and EU teams. Full US East Coast overlap, EU work authorisation.*
