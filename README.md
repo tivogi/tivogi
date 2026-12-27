@@ -22,11 +22,25 @@ The hard part was never making it answer well. It was making it not answer badly
 
 ---
 
+### Five projects you can open right now
+
+Personal projects, built with Claude Code. Each one says how it was measured and where it loses.
+
+| | What it does | What was measured |
+|---|---|---|
+| **[Air Orchestra](https://tivogi.github.io/air-orchestra/)**<br>[code](https://github.com/tivogi/air-orchestra) | Move your hand in front of a webcam and an orchestra plays Beethoven with you | In simulated performances, its notes sound about 90 ms earlier than waiting for the hand to land. With real conductors it ties |
+| **[Would You Sell](https://tivogi.github.io/would-you-sell/)**<br>[code](https://github.com/tivogi/would-you-sell) | Real crypto pump-and-dumps, replayed at the speed they had, against a detector | It catches 80% of them, usually in 3 seconds. One simple signal catches 73%, in 11 |
+| **[Padel POV](https://tivogi.github.io/padel-pov/)**<br>[code](https://github.com/tivogi/padel-pov) | A real point filmed by one camera, rebuilt in 3D and seen through a player's eyes | It places the bounce with a median error of 13 cm, from 28 metres away. It starts from published labels, not raw video |
+| **[Rinde](https://tivogi.github.io/rinde/)**<br>[code](https://github.com/tivogi/rinde) | The same groceries in every supermarket of Argentina, month by month | 1.3 billion public prices with DuckDB, dbt and Dagster. Its monthly index lost to repeating last month, so the page does not show one |
+| **[Letra Chica](https://tivogi.github.io/letra-chica/)**<br>[code](https://github.com/tivogi/letra-chica) | Each clause of a rental contract, stamped and sewn to the law of the day it was signed | 74% on its second exam of 300 questions, where always giving the commonest answer gets 62%. The answer keys were written by AI agents, not lawyers |
+
+---
+
 ### Selected work
 
 **Conversational WhatsApp agent for a real-estate brokerage** · Node.js · TypeScript · PostgreSQL · WhatsApp Cloud API
 ~26k lines of code and ~14k of tests. Nine integrations, twelve cron jobs, sixteen versioned migrations. Three-level test suite: 1,333 unit tests with no network or database, 104 scenarios against the live model validated by the *production* guard at `pass^4`, and scripted end-to-end conversations. Per-call token telemetry with a hard spend ceiling.
-→ [Architecture write-up](https://github.com/tivogi) *(update this link)*
+→ [Architecture write-up](https://github.com/tivogi/whatsapp-agent-architecture)
 
 **AI booking agent + bilingual revenue site** · n8n · Claude · Square API · Next.js 15 · Cloudflare Workers
 Cold inbound message to a confirmed appointment in a live Square calendar, with natural-language dates resolved against real availability. 48-route Next.js app on Cloudflare Workers with a `verify:slugs` prebuild step that fails the build when a page slug drifts from a catalogue ID.
